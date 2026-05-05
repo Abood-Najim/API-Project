@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Project - All Products</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="./assets/css/main.css" />
+</head>
+<body>
+  <header>
+    <nav class="top-navigation navbar sticky-top navbar-expand-lg">
+      <div class="container-fluid">
+        <a class="navbar-brand brand-logo" href="./index.html">API Project</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./shop.html">Shop</a>
+            </li>
+          </ul>
+          <form class="d-flex search-bar-custom" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-custom" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="shop-header py-4">
+    <div class="container">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-md-4">
+          <h2 class="shop-title">All Products</h2>
+        </div>
+        <div class="col-md-6">
+          <div class="sorting-controls d-flex gap-3 justify-content-end">
+            <div class="sort-group">
+              <label class="me-2 fw-bold">Sort by:</label>
+              <select id="sortBy" class="form-select d-inline-block w-auto">
+                <option value="title">Title</option>
+                <option value="price">Price</option>
+              </select>
+            </div>
+            <div class="sort-group">
+              <label class="me-2 fw-bold">Order:</label>
+              <select id="sortOrder" class="form-select d-inline-block w-auto">
+                <option value="asc">Ascending</option>
+                <option value="desc">Descending</option>
+              </select>
+            </div>
+            <button id="applySortBtn" class="btn btn-outline-custom">Apply</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="product-cards-section py-4">
+    <div class="container">
+      <div class="row d-flex justify-content-around gy-5" id="allProductsContainer"></div>
+    </div>
+  </section>
+
+  <section class="pagination-section py-4">
+    <div class="container">
+      <nav aria-label="Page navigation">
+        <ul class="pagination justify-content-center" id="paginationContainer"></ul>
+      </nav>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="./assets/js/shop.js"></script>
+</body>
+</html>
